@@ -1,0 +1,1 @@
+from .part_proto_segmentor import PartProtoSegmentor
