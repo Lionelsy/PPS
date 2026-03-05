@@ -14,7 +14,7 @@ Partial Points Segmenter (PPS) is a unified framework for **partially category-s
 
 ### Problem Setting
 <p align="center">
-  <img src="assets/set.jpg" width="45%">
+  <img src="assets/set.png" width="80%">
 </p>
 
 
@@ -55,6 +55,17 @@ cd libs/pointops
 python setup.py install
 ```
 
+## Dataset
+
+Download the three datasets:
+
+- [WHU-Urban 3D](https://whu3d.com/), only mls-w data are used in this work;
+
+- [Campus3D](https://3d.nus.app/showcase/)
+
+- [ZAHA](https://tum2t.win/datasets/pc-mls)
+
+
 ## Quick Start
 
 ### Training
@@ -71,10 +82,10 @@ python tools/test.py --config-file exp/urban3dmls/part-semseg-ptv3-pps/config.py
 
 ### Model Zoo
 
-| Model      |   mIoU |   mAcc | exp                                                                        | log                                                                                  | weight                                                                                          |
-| ---------- | -----: | -----: | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| PTv3       | 0.1834 | 0.3236 | [Link](https://huggingface.co/Lionelsy/PPS/tree/main/part-semseg-ptv3)     | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3/train.log)     | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3/model/model_best.pth)     |
-| PTv3 + PPS | 0.3900 | 0.4868 | [Link](https://huggingface.co/Lionelsy/PPS/tree/main/part-semseg-ptv3-pps) | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3-pps/train.log) | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3-pps/model/model_best.pth) |
+| Model      | exp                                                                        | log                                                                                  | weight                                                                                          |
+| ---------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| PTv3       | [Link](https://huggingface.co/Lionelsy/PPS/tree/main/part-semseg-ptv3)     | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3/train.log)     | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3/model/model_best.pth)     |
+| PTv3 + PPS | [Link](https://huggingface.co/Lionelsy/PPS/tree/main/part-semseg-ptv3-pps) | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3-pps/train.log) | [Link](https://huggingface.co/Lionelsy/PPS/blob/main/part-semseg-ptv3-pps/model/model_best.pth) |
 
 
 ## News
